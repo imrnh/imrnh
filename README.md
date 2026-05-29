@@ -22,6 +22,12 @@ I’m a ML Researcher with expertise data valuation and explainable AI. I've mad
 <br>
 
 
+### Research
+
+- `F2HF`: Interpretability method for vision transformer. <a href="https://imranhossen.org/research/f2hf/"> Link</a>. Please check the [paper here](https://ieeexplore.ieee.org/document/11491078).
+
+<br>
+
 ### ⚙️ Core Expertise & Tech Stack  
 *Computer Vision* • *Audio Processing* • *Generative AI*
 
@@ -40,11 +46,6 @@ Python, C++, SQL &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;
 <br>
 
 
-### Research
-
-- `F2HF`: Interpretability method for vision transformer. <a href="https://imranhossen.org/research/f2hf/"> Link</a>. Please check the [paper here](https://ieeexplore.ieee.org/document/11491078).
-
-<br>
 
 ### 🚀 Selected Projects  
 
