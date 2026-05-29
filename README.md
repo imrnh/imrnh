@@ -1,11 +1,10 @@
 # 👋 Hi, I'm **Imran Hossen**<br>
-🔬 **Machine Learning Engineer, Researcher in Generative & Explainable AI**  
+🔬 **Data value and Explinable AI researcher | SQA@Enosis Ltd.**  
 📍 *Dhaka, Bangladesh*
 
 
 ### 🧠 About Me  
-I’m a ML Engineer with expertise <ins>*Video*</ins>, <ins>*Image*</ins> and <ins>*Audio*</ins> processing. 
-I'm also an Explainable AI & Generative AI Researcher primarily working with Normalizing flows and Diffusion based methods. I've made `F2HF`, an interpretability method for Vision Transformers. 
+I’m a ML Researcher with expertise data valuation and explainable AI. I've made `F2HF`, an interpretability method for Vision Transformers. 
 <br>
 
 
@@ -43,7 +42,7 @@ Python, C++, SQL &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;
 
 ### Research
 
-- `F2HF`: Interpretability method for vision transformer. <a href="https://research.imranhossen.org/f2hf"> Link</a>
+- `F2HF`: Interpretability method for vision transformer. <a href="https://imranhossen.org/research/f2hf/"> Link</a>. Please check the [paper here](https://ieeexplore.ieee.org/document/11491078).
 
 <br>
 
