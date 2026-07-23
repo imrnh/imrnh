@@ -1,5 +1,5 @@
 # 👋 Hi, I'm **Imran Hossen**<br>
-🔬 **Data value and Explinable AI researcher | SQA@Enosis Ltd.**  
+🔬 **Data Quality and Explinable AI researcher | SQA@Enosis Ltd.**  
 📍 *Dhaka, Bangladesh*
 
 
