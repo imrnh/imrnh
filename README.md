@@ -50,9 +50,12 @@ Rust, C++, Python, Javascript &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp
 
 ###  Open Source
 
-**[doc_graphics_parser](https://github.com/imrnh/doc_graphics_parser)**: Extracts tables and figures from PDF, DOCX and PPTX files.
+<h4>1. <a href="https://github.com/imrnh/doc_graphics_parser">doc_graphics_parser</a></h4> &nbsp;&nbsp;&nbsp;&nbsp;Extracts tables and figures from PDF, DOCX and PPTX files.
 
 
+<br>
+<br>
+<br>
 
 
 ### Selected Projects
